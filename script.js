@@ -73,7 +73,7 @@
       document.querySelectorAll('.site-nav a, .drawer-nav a')
     );
     var currentPath = normalizePath(window.location.pathname);
-    var sectionIds = ['workflow', 'solutions', 'track-record'];
+    var sectionIds = ['process', 'services', 'track-record'];
     var sections = [];
     var intersectingMap = {};
     var activeSectionId = '';
@@ -644,6 +644,15 @@
         }
       }
 
+      if (messageEl && messageEl.value.trim() === '' && !itemCode && matchedTopic === 'tco-audit') {
+        messageEl.value =
+          'Async Workflow & SaaS TCO Audit intake (AED 950):\n' +
+          '- Team size & industry: \n' +
+          '- Systems / exports involved (e.g. Bayzat, Zoho People, biometric CSV): \n' +
+          '- Current SaaS tools & approx. monthly cost: \n' +
+          '- Most painful manual report or month-end task: ';
+      }
+
       if (messageEl && messageEl.value.trim() === '' && itemCode) {
         var topicLabel = getTopicLabel(matchedTopic || (topicEl ? topicEl.value : ''));
         if (itemCode === 'XL-05') {
@@ -681,7 +690,7 @@
 
       if (submittedParam === '1') {
         setSuccessStatus(
-          'Thank you — your inquiry was submitted. Federico Dumagpi will reply by email within 24 hours (Dubai UTC+4).'
+          'Thank you — your inquiry was submitted. Federico Dumagpi will reply by email by the next business day (Dubai UTC+4).'
         );
       }
     }
@@ -909,7 +918,7 @@
             nameVal +
             '. Federico Dumagpi will reply to ' +
             emailVal +
-            ' within 24 hours (Dubai UTC+4).'
+            ' by the next business day (Dubai UTC+4).'
         );
       } catch (err) {
         var isAbort = timedOut || (err && err.name === 'AbortError');
