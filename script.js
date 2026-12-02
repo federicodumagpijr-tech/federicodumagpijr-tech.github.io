@@ -588,6 +588,7 @@
     var emailEl = document.getElementById('contact-email');
     var topicEl = document.getElementById('topic');
     var messageEl = document.getElementById('message');
+    var consentEl = document.getElementById('contact-consent');
     var submitBtn = document.getElementById('contact-submit');
     var statusEl = document.getElementById('form-status');
     var honeyEl = form.querySelector('input[name="_honey"]');
@@ -753,14 +754,15 @@
 
     function validateField(el) {
       if (!el) return true;
+      if (el.type === 'checkbox') return !!el.checked;
       var val = el.value.trim();
       if (el === emailEl) return emailPattern.test(val);
       return val.length > 0;
     }
 
-    [nameEl, emailEl, topicEl, messageEl].forEach(function (fieldEl) {
+    [nameEl, emailEl, topicEl, messageEl, consentEl].forEach(function (fieldEl) {
       if (!fieldEl) return;
-      var eventName = fieldEl.tagName === 'SELECT' ? 'change' : 'input';
+      var eventName = (fieldEl.tagName === 'SELECT' || fieldEl.type === 'checkbox') ? 'change' : 'input';
       fieldEl.addEventListener(eventName, function () {
         if (fieldEl.getAttribute('aria-invalid') === 'true' && validateField(fieldEl)) {
           setFieldValidity(fieldEl, true);
@@ -816,11 +818,13 @@
       var emailValid = validateField(emailEl);
       var topicValid = validateField(topicEl);
       var messageValid = validateField(messageEl);
+      var consentValid = validateField(consentEl);
 
       setFieldValidity(nameEl, nameValid);
       setFieldValidity(emailEl, emailValid);
       setFieldValidity(topicEl, topicValid);
       setFieldValidity(messageEl, messageValid);
+      setFieldValidity(consentEl, consentValid);
 
       var missing = [];
       var firstInvalid = null;
@@ -840,6 +844,10 @@
       if (!messageValid) {
         missing.push('your project details');
         firstInvalid = firstInvalid || messageEl;
+      }
+      if (!consentValid) {
+        missing.push('consent to the Privacy Policy');
+        firstInvalid = firstInvalid || consentEl;
       }
 
       if (firstInvalid) {
@@ -910,7 +918,7 @@
         }
 
         form.reset();
-        [nameEl, emailEl, topicEl, messageEl].forEach(function (fieldEl) {
+        [nameEl, emailEl, topicEl, messageEl, consentEl].forEach(function (fieldEl) {
           if (fieldEl) fieldEl.removeAttribute('aria-invalid');
         });
         setSuccessStatus(
