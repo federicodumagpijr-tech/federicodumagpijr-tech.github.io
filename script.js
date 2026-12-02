@@ -737,7 +737,7 @@
       statusEl.className = 'form-status is-error';
 
       var lead = isTimeout
-        ? 'The submission timed out after 9 seconds, so your message is preserved above. Please '
+        ? 'The submission timed out after 25 seconds, so your message is preserved above. Please '
         : 'Automatic submission could not be completed, so your message is preserved above. Please ';
 
       statusEl.appendChild(document.createTextNode(lead));
@@ -876,7 +876,7 @@
         ? setTimeout(function () {
             timedOut = true;
             controller.abort();
-          }, 9000)
+          }, 25000)
         : null;
 
       try {
@@ -891,6 +891,7 @@
             email: emailVal,
             topic: topicLabel,
             message: messageVal,
+            privacy_consent: consentEl && consentEl.checked ? 'yes' : 'no',
             _subject:
               subjectEl && subjectEl.value
                 ? subjectEl.value
