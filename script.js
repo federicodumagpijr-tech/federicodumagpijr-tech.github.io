@@ -577,7 +577,7 @@
   }
 
   /* ==========================================================================
-     5. CONTACT PRE-FILL & FORMSUBMIT AJAX WITH MAILTO FALLBACK
+     5. CONTACT PRE-FILL & WEB3FORMS AJAX WITH MAILTO FALLBACK
      ========================================================================== */
   function initContactForm() {
     var form = document.getElementById('contact-form');
@@ -591,8 +591,9 @@
     var consentEl = document.getElementById('contact-consent');
     var submitBtn = document.getElementById('contact-submit');
     var statusEl = document.getElementById('form-status');
-    var honeyEl = form.querySelector('input[name="_honey"]');
-    var subjectEl = form.querySelector('input[name="_subject"]');
+    var honeyEl = form.querySelector('input[name="botcheck"]');
+    var subjectEl = form.querySelector('input[name="subject"]');
+    var accessKeyEl = form.querySelector('input[name="access_key"]');
     var prefillLinks = Array.prototype.slice.call(document.querySelectorAll('[data-prefill-topic]'));
 
     var submitBtnOriginalNodes = submitBtn ? cloneChildNodes(submitBtn) : [];
@@ -737,7 +738,7 @@
       statusEl.className = 'form-status is-error';
 
       var lead = isTimeout
-        ? 'The submission timed out after 25 seconds, so your message is preserved above. Please '
+        ? 'The submission timed out after 12 seconds, so your message is preserved above. Please '
         : 'Automatic submission could not be completed, so your message is preserved above. Please ';
 
       statusEl.appendChild(document.createTextNode(lead));
@@ -808,7 +809,7 @@
       e.preventDefault();
 
       // Silently ignore bot submissions via honeypot field.
-      if (honeyEl && honeyEl.value.trim() !== '') {
+      if (honeyEl && (honeyEl.type === 'checkbox' ? honeyEl.checked : honeyEl.value.trim() !== '')) {
         return;
       }
 
@@ -876,28 +877,30 @@
         ? setTimeout(function () {
             timedOut = true;
             controller.abort();
-          }, 25000)
+          }, 12000)
         : null;
 
       try {
-        var response = await fetch('https://formsubmit.co/ajax/federico.dumagpi.jr@gmail.com', {
+        var response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
             Accept: 'application/json',
             'Content-Type': 'application/json'
           },
           body: JSON.stringify({
-            name: nameVal,
-            email: emailVal,
-            topic: topicLabel,
-            message: messageVal,
-            privacy_consent: consentEl && consentEl.checked ? 'yes' : 'no',
-            _subject:
+            access_key: accessKeyEl ? accessKeyEl.value : '07f11a8f-8644-425c-b5e7-c9ce2e19c98e',
+            subject:
               subjectEl && subjectEl.value
                 ? subjectEl.value
                 : 'Consulting Inquiry — federico-d.web.app',
-            _captcha: 'false',
-            _honey: ''
+            from_name: 'federico-d.web.app',
+            name: nameVal,
+            email: emailVal,
+            replyto: emailVal,
+            topic: topicLabel,
+            message: messageVal,
+            privacy_consent: consentEl && consentEl.checked ? 'yes' : 'no',
+            botcheck: false
           }),
           signal: controller ? controller.signal : undefined
         });

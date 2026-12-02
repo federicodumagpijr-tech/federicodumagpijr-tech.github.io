@@ -36,7 +36,7 @@
 
   <!-- Styles & Deferred Script -->
   <link rel="stylesheet" href="/styles.css?v=20261202">
-  <script src="/script.js?v=20261202b" defer></script>
+  <script src="/script.js?v=20261202c" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -1280,11 +1280,12 @@
         </div>
 
         <div class="contact-grid">
-          <form id="contact-form" class="contact-form" novalidate action="https://formsubmit.co/federico.dumagpi.jr@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="Consulting Inquiry — federico-d.web.app">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="https://federico-d.web.app/?submitted=1#contact">
-            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <form id="contact-form" class="contact-form" novalidate action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="07f11a8f-8644-425c-b5e7-c9ce2e19c98e">
+            <input type="hidden" name="subject" value="Consulting Inquiry — federico-d.web.app">
+            <input type="hidden" name="from_name" value="federico-d.web.app">
+            <input type="hidden" name="redirect" value="https://federico-d.web.app/?submitted=1#contact">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="field">
               <label for="contact-name">Your Name *</label>
@@ -1330,7 +1331,7 @@
             <div class="field field-consent">
               <label class="consent-label" for="contact-consent">
                 <input type="checkbox" id="contact-consent" name="privacy_consent" required value="yes">
-                <span>I agree to the <a href="/privacy" class="inline-link">Privacy Policy</a> and <a href="/terms" class="inline-link">Terms &amp; Refunds</a>, and consent to my inquiry being processed via FormSubmit and email so Federico Dumagpi can respond. *</span>
+                <span>I agree to the <a href="/privacy" class="inline-link">Privacy Policy</a> and <a href="/terms" class="inline-link">Terms &amp; Refunds</a>, and consent to my inquiry being processed via Web3Forms and email so Federico Dumagpi can respond. *</span>
               </label>
             </div>
 
