@@ -648,11 +648,11 @@
 
       if (messageEl && messageEl.value.trim() === '' && !itemCode && matchedTopic === 'tco-audit') {
         messageEl.value =
-          'Async Workflow & SaaS TCO Audit intake (AED 950):\n' +
+          'Workflow & TCO Diagnostic brief:\n' +
           '- Team size & industry: \n' +
-          '- Systems / exports involved (e.g. Bayzat, Zoho People, biometric CSV): \n' +
+          '- Systems / exports involved (e.g. HRIS, attendance logs, finance CSVs): \n' +
           '- Current SaaS tools & approx. monthly cost: \n' +
-          '- Most painful manual report or month-end task: ';
+          '- Most time-consuming manual report or month-end task: ';
       }
 
       if (messageEl && messageEl.value.trim() === '' && itemCode) {
@@ -692,13 +692,13 @@
 
       if (submittedParam === '1') {
         setSuccessStatus(
-          'Thank you — your inquiry was submitted. Federico Dumagpi will reply by email by the next business day (Dubai UTC+4).'
+          'Thank you — your inquiry was submitted. The Data Lab Solutions team will reply by email within one business day.'
         );
       }
     }
 
     function buildMailtoHref(nameVal, emailVal, topicLabel, messageVal) {
-      var subjectText = 'Consulting Inquiry: ' + (topicLabel || 'Project Request');
+      var subjectText = 'Resource Inquiry: ' + (topicLabel || 'Workflow Request');
       var rawBody = [
         'Name: ' + nameVal,
         'Email: ' + emailVal,
@@ -749,7 +749,7 @@
       statusEl.appendChild(link);
 
       statusEl.appendChild(
-        document.createTextNode(' or email federico.dumagpi.jr@gmail.com directly.')
+        document.createTextNode(' or use the direct support link in the footer.')
       );
     }
 
@@ -892,8 +892,8 @@
             subject:
               subjectEl && subjectEl.value
                 ? subjectEl.value
-                : 'Consulting Inquiry — federico-d.web.app',
-            from_name: 'federico-d.web.app',
+                : 'Resource Inquiry — Data Lab Solutions',
+            from_name: 'Data Lab Solutions',
             name: nameVal,
             email: emailVal,
             replyto: emailVal,
@@ -928,9 +928,9 @@
         setSuccessStatus(
           'Inquiry received — thank you, ' +
             nameVal +
-            '. Federico Dumagpi will reply to ' +
+            '. The Data Lab Solutions team will reply to ' +
             emailVal +
-            ' by the next business day (Dubai UTC+4).'
+            ' within one business day.'
         );
       } catch (err) {
         var isAbort = timedOut || (err && err.name === 'AbortError');

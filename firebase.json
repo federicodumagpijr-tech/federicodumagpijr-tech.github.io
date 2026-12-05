@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "datalabsolutions",
     "public": ".",
     "cleanUrls": true,
     "trailingSlash": false,

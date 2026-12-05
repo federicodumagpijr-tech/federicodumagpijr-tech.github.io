@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://federico-d.web.app/sitemap.xml
+Sitemap: https://datalabsolutions.web.app/sitemap.xml

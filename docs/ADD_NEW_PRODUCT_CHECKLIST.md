@@ -1,6 +1,6 @@
-# Reusable Runbook: Adding a New Payhip Product to `federico-d.web.app`
+# Reusable Runbook: Adding a New Payhip Product to `datalabsolutions.web.app`
 
-Use this checklist and prompt template whenever a new digital product is published on Payhip (`FDigitalFlow`) and needs to be added to `https://federico-d.web.app/store`.
+Use this checklist and prompt template whenever a new digital product is published on Payhip (`FDigitalFlow`) and needs to be added to `https://datalabsolutions.web.app/store`.
 
 ---
 
@@ -9,7 +9,7 @@ Use this checklist and prompt template whenever a new digital product is publish
 Copy and paste the prompt below into Antigravity whenever you have a new product ready:
 
 ```text
-Follow docs/ADD_NEW_PRODUCT_CHECKLIST.md to add my new Payhip product to https://federico-d.web.app/store and deploy it live:
+Follow docs/ADD_NEW_PRODUCT_CHECKLIST.md to add my new Payhip product to https://datalabsolutions.web.app/store and deploy it live:
 - Payhip URL: https://payhip.com/b/[YOUR_CODE]
 - Local Product Folder: [FULL_FOLDER_PATH]
 - Target Store Category: [excel | business | software | life]
@@ -120,7 +120,7 @@ Whenever a product is added (or removed), update all 7 places below so static HT
 6. **`index.html` — Homepage Track Record Counter (`#track-record`, Line ~586):**
    - Update `<strong class="track-val">[TOTAL] Kits</strong>` under `Verified Digital Toolkits`.
 7. **`sitemap.xml` — `<lastmod>` Dates:**
-   - Update `<lastmod>YYYY-MM-DD</lastmod>` for both `https://federico-d.web.app/` and `https://federico-d.web.app/store` to the current deployment date.
+   - Update `<lastmod>YYYY-MM-DD</lastmod>` for both `https://datalabsolutions.web.app/` and `https://datalabsolutions.web.app/store` to the current deployment date.
 
 ---
 
@@ -128,11 +128,11 @@ Whenever a product is added (or removed), update all 7 places below so static HT
 
 1. **Deploy & Push:**
    - Run `firebase deploy --only hosting` (or commit and push to `origin/main` so GitHub Actions deploys to Firebase Hosting).
-2. **Verify Live Store (`https://federico-d.web.app/store`):**
+2. **Verify Live Store (`https://datalabsolutions.web.app/store`):**
    - Confirm `All Toolkits` button and `Showing [TOTAL] toolkits` reflect the new total.
    - Click each category filter button (`All Toolkits`, `Excel, Power Query & Finance`, `HR, Ops & Consulting AI`, `Software & Web Utilities`, `Education & Wellness AI`) and confirm the filtered count and cards update accurately.
    - Click `What's Included` on the new product card to confirm `#specs-[slug]` expands and collapses cleanly.
-   - Test deep-linking via `https://federico-d.web.app/store#[kebab-case-slug]` to confirm it auto-scrolls to the card and opens its `What's Included` drawer.
+   - Test deep-linking via `https://datalabsolutions.web.app/store#[kebab-case-slug]` to confirm it auto-scrolls to the card and opens its `What's Included` drawer.
    - Click `Buy on Payhip` on the new card to confirm it opens the live Payhip listing in a new tab.
-3. **Verify Live Homepage (`https://federico-d.web.app/`):**
+3. **Verify Live Homepage (`https://datalabsolutions.web.app/`):**
    - Confirm the `#track-record` stat reads `[TOTAL] Kits`.

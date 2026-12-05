@@ -1,6 +1,6 @@
 ---
 name: add-store-product
-description: "Adds a new Payhip digital product to federico-d.web.app/store, updates all 7 count and compatibility touchpoints across store.html, index.html, script.js, and sitemap.xml, deploys live to Firebase Hosting, and verifies live in the browser. Use whenever adding or updating products on the website storefront."
+description: "Adds a new Payhip digital product to datalabsolutions.web.app/store, updates all 7 count and compatibility touchpoints across store.html, index.html, script.js, and sitemap.xml, deploys live to Firebase Hosting, and verifies live in the browser. Use whenever adding or updating products on the website storefront."
 ---
 
 # Add Store Product Workflow
@@ -30,4 +30,4 @@ Never copy paid product archives (`.zip`, `.xlsx`, `.pdf`) into the public websi
 4. Deploy live:
    - `firebase deploy --only hosting`
    - Git commit & push to `origin/main`
-5. Verify live at `https://federico-d.web.app/store` using browser subagent.
+5. Verify live at `https://datalabsolutions.web.app/store` using browser subagent.
