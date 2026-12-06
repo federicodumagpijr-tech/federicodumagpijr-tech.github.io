@@ -37,7 +37,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Styles & Deferred Script -->
-  <link rel="stylesheet" href="/styles.css?v=20261205e">
+  <link rel="stylesheet" href="/styles.css?v=20261206d">
   <script src="/script.js?v=20261205c" defer></script>
 
   <!-- Structured Data -->
@@ -214,36 +214,45 @@
 
   <main id="main">
     <!-- Guide Header & TL;DR -->
-    <section class="page-hero">
+    <section class="page-hero has-media">
       <div class="frame">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Attendance Reconciliation Guide</span>
-        </nav>
+        <div class="page-hero-stage">
+          <div class="page-hero-media">
+            <img src="/assets/guide-hero.jpg" width="1400" height="933" fetchpriority="high" decoding="async" alt="Operations team reviewing documented workflow logic and spreadsheets across laptops at a desk">
+          </div>
+          <div class="page-hero-content">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Attendance Reconciliation Guide</span>
+            </nav>
 
-        <span class="section-eyebrow">Field Manual · Power Query &amp; HRIS Operations</span>
-        <h1>How to Reconcile Multi-Branch Biometric Attendance &amp; Overnight Shifts in Excel Power Query</h1>
-        <p class="lead">
-          A repeatable, zero-macro workflow for turning raw time-clock CSV exports and HRMS leave tables into an audit-ready payroll cut-off register—without false deductions on overnight shifts or single-punch exceptions.
-        </p>
-
-        <div class="guide-callout" role="note" aria-label="Direct answer summary" style="margin-top: 1.25rem; max-width: 52rem;">
-          <p>
-            <strong>Direct Answer (4-Stage Pipeline):</strong> Reliable multi-branch attendance reconciliation replaces per-date <code>MIN</code>/<code>MAX</code> formulas with four deterministic Power Query steps: (1) culture-explicit folder ingestion and Staff ID normalization, (2) bounce-punch de-duplication within a 3&ndash;5 minute window, (3) shift-window pairing that anchors overnight clock-outs (<code>06:04+1</code>) back to the shift start date, and (4) a left-outer join against approved HRMS leave with a mandatory row-count tie-out check.
-          </p>
+            <span class="section-eyebrow">Field Manual · Power Query &amp; HRIS Operations</span>
+            <h1>How to Reconcile Multi-Branch Biometric Attendance &amp; Overnight Shifts in Excel Power Query</h1>
+            <p class="lead">
+              A repeatable, zero-macro workflow for turning raw time-clock CSV exports and HRMS leave tables into an audit-ready payroll cut-off register—without false deductions on overnight shifts or single-punch exceptions.
+            </p>
+          </div>
         </div>
 
-        <nav class="guide-toc" aria-label="Table of contents">
-          <h2>In This Field Guide</h2>
-          <ol>
-            <li><a href="#why-min-max-fails">Why naive MIN/MAX formulas fail on real biometric exports</a></li>
-            <li><a href="#four-stage-pipeline">The 4-stage Power Query reconciliation pipeline (with M-code pattern)</a></li>
-            <li><a href="#trade-offs">Before vs. after workflow trade-offs</a></li>
-            <li><a href="#audit-checklist">5-point pre-payroll cut-off audit checklist (ISO 9001 controls)</a></li>
-            <li><a href="#guide-faq">Technical FAQ</a></li>
-          </ol>
-        </nav>
+        <div class="page-hero-below">
+          <div class="guide-callout" role="note" aria-label="Direct answer summary" style="margin-top: 0; max-width: 52rem;">
+            <p>
+              <strong>Direct Answer (4-Stage Pipeline):</strong> Reliable multi-branch attendance reconciliation replaces per-date <code>MIN</code>/<code>MAX</code> formulas with four deterministic Power Query steps: (1) culture-explicit folder ingestion and Staff ID normalization, (2) bounce-punch de-duplication within a 3&ndash;5 minute window, (3) shift-window pairing that anchors overnight clock-outs (<code>06:04+1</code>) back to the shift start date, and (4) a left-outer join against approved HRMS leave with a mandatory row-count tie-out check.
+            </p>
+          </div>
+
+          <nav class="guide-toc" aria-label="Table of contents">
+            <h2>In This Field Guide</h2>
+            <ol>
+              <li><a href="#why-min-max-fails">Why naive MIN/MAX formulas fail on real biometric exports</a></li>
+              <li><a href="#four-stage-pipeline">The 4-stage Power Query reconciliation pipeline (with M-code pattern)</a></li>
+              <li><a href="#trade-offs">Before vs. after workflow trade-offs</a></li>
+              <li><a href="#audit-checklist">5-point pre-payroll cut-off audit checklist (ISO 9001 controls)</a></li>
+              <li><a href="#guide-faq">Technical FAQ</a></li>
+            </ol>
+          </nav>
+        </div>
       </div>
     </section>
 
