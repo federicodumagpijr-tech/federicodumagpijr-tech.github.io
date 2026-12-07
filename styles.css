@@ -846,8 +846,13 @@ p { margin: 0; text-wrap: pretty; }
 }
 .faq-item[open] { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
 .faq-item summary {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.25rem;
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem; min-height: 3.25rem;
   padding: 1rem 1.25rem; font-size: 1rem; font-weight: 700; color: var(--fg-strong); cursor: pointer; list-style: none;
+}
+.faq-item summary > span:first-child {
+  flex: 1 1 auto;
+  margin-right: auto;
+  padding-right: 0.75rem;
 }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after { content: "+"; font-family: var(--font-mono); font-size: 1.25rem; font-weight: 600; color: var(--accent); line-height: 1; flex-shrink: 0; }
