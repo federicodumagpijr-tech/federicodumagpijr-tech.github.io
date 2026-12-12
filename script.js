@@ -4,6 +4,12 @@
   // Immediately flag JS availability so reveal transitions only gate progressive enhancements.
   document.documentElement.classList.add('has-js');
 
+  // Activate non-blocking Google Fonts stylesheet once parsed.
+  var gf = document.getElementById('google-fonts-css');
+  if (gf && gf.media !== 'all') {
+    gf.media = 'all';
+  }
+
   var reducedMotionQuery = typeof window.matchMedia === 'function'
     ? window.matchMedia('(prefers-reduced-motion: reduce)')
     : null;
@@ -210,12 +216,12 @@
       });
     }
 
-    if (currentPath === '/' && sections.length) {
+    if (currentPath === '/' && sections.length && typeof IntersectionObserver === 'undefined') {
       activeSectionId = pickActiveSectionFromRects();
     }
 
     applyNavActiveState();
-    updateScrollMetrics();
+    scheduleScrollUpdate();
   }
 
   /* ==========================================================================
