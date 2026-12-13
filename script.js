@@ -79,7 +79,7 @@
       document.querySelectorAll('.site-nav a, .drawer-nav a')
     );
     var currentPath = normalizePath(window.location.pathname);
-    var sectionIds = ['process', 'services', 'track-record'];
+    var sectionIds = ['apify-tools', 'process', 'services', 'track-record'];
     var sections = [];
     var intersectingMap = {};
     var activeSectionId = '';

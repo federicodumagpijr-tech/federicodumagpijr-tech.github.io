@@ -18,7 +18,7 @@
       "README.md",
       "**/*.md",
       "**/*.py",
-      "!(robots).txt",
+      "!(robots|llms).txt",
       "*/**/*.txt",
       "antigravitylogo.svg",
       "firebaselogo.svg"
@@ -68,6 +68,19 @@
           {
             "key": "Cache-Control",
             "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/llms.txt",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "Content-Type",
+            "value": "text/plain; charset=utf-8"
           }
         ]
       },

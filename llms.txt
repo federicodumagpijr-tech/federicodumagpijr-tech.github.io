@@ -1,0 +1,38 @@
+# Data Lab Solutions
+
+> Founded by **Federico Dumagpi** (Data Lab Solutions and Consulting). We build unlocked Excel and Power Query workflow toolkits, deterministic UAE labor & payroll compliance APIs (Apify Store / MCP), and fixed-fee B2B operational sprints for UAE, Philippine, and global SMEs — with zero recurring SaaS lock-in.
+
+## Core Web & Storefront
+
+- [Homepage](https://datalabsolutions.web.app/): Unlocked Excel workbooks, deterministic Power Query ETL pipelines, Power BI templates, live UAE Compliance APIs, and fixed-scope B2B sprints.
+- [Digital Toolkits Store](https://datalabsolutions.web.app/store): 14 ready-to-use Excel, Power Query, offline browser calculator, and AI prompt kits ($12–$39 USD, instant checkout via Payhip).
+- [Power Query Attendance Reconciliation Guide](https://datalabsolutions.web.app/attendance-reconciliation-guide): Field manual for overnight shift pairing (`21:58` to `06:04+1`), mixed regional CSV date parsing, and HRMS leave matching.
+- [Payhip Storefront](https://payhip.com/DataLabSolutions): Direct instant-download checkout in USD.
+
+## Fixed-Fee B2B Services
+
+- **Year-End Payroll & Compliance Reconciler Setup ($750 USD · 48-hour sprint):** Local Excel Power Query pipeline built strictly on anonymized column headers (zero live salary data leaves your office); flags attendance, overtime, and payroll compliance variances in one click.
+- **ISO 9001:2026 Transition Gap Audit & Visio Map Pack ($1,200 USD · 5 business days):** Clause-by-clause transition gap matrix (Clauses 4–7) plus up to 4 redrawn MS Visio SOP process maps; starts with a free 3-gap Quality Manual Table of Contents markup.
+- **AI-Search Ready Google Business Profile Overhaul ($500 USD · 72-hour turnaround):** Primary/secondary categories, AI-readable service pricing, 15 seeded Q&As, and a 30-day review & post kit.
+- **Async Workflow & SaaS TCO Diagnostic ($260 USD · 3–4 business days):** 1-page 3-year TCO roadmap + video breakdown (100% credited toward Tier 1–2 packages).
+- **Toolkit "Fit-to-Your-Data" Setup ($340 USD · 3–4 business days):** Wires 1–2 real CSV exports and up to 3 organization rules into a purchased Payhip Excel kit.
+- **Tier 1 — Focused Workflow Package ($950–$1,500 USD):** Power Query ETL pipeline (up to 3 sources), validation checks, SOP, walkthrough video, and 14-day stabilization.
+- **Tier 2 — Department BI / Ops System ($2,050–$3,250 USD):** Star-schema Power BI model, 3–5 KPI pages, scheduled refresh setup, SOP, and 30-day stabilization.
+- **Tier 3 — Static Web + Lead-Ops Kit ($1,225–$2,300 USD):** Up to 6 responsive pages wired into automated lead-capture routing with zero plugin bloat.
+
+## Live Apify MCP & Compliance APIs (`data_lab_solutions`)
+
+All 4 Actors are published on Apify Store, support REST API and Model Context Protocol (MCP) agent integrations, and run on transparent Pay-Per-Event (PPE) pricing (`$0.00005` actor start at default memory; validation/input errors are never charged):
+
+- **[UAE Gratuity & Final Settlement Calculator](https://apify.com/data_lab_solutions/uae-gratuity-calculator)** (`$0.05` per valid calculation · `128 MB` default RAM): Deterministic UAE Mainland EOSB gratuity, annual leave encashment, pro-rata salary, Article 43 notice compensation, Article 19/28 overtime & public holidays, repatriation, lawful deductions, and Article 53 14-day settlement deadline under Federal Decree-Law No. 33 of 2021.
+- **[UAE WPS SIF File Validator](https://apify.com/data_lab_solutions/uae-wps-sif-validator)** (`$0.10` per validated `.SIF` file · `128 MB` default RAM): Pre-bank validation for UAE Wages Protection System `.SIF` files against CBUAE & MoHRE rules; catches EDR, EVP, and SCR errors, 1-fils mismatches, UAE IBAN Mod-97 errors, and Excel formatting bugs.
+- **[UAE Payroll, Attendance & WPS Discrepancy Reconciler](https://apify.com/data_lab_solutions/uae-payroll-reconciler)** (`$0.20` per reconciliation audit · `128 MB` default RAM): Deterministic 3-way payroll, attendance, and UAE WPS reconciliation engine flagging phantom/terminated payouts, duplicate payroll entries, missing active employees, base/overtime variances, bank disbursement mismatches, and MoHRE/MR 340 compliance issues.
+- **[Domain to LLM Knowledge Base & Markdown Extractor](https://apify.com/data_lab_solutions/domain-to-knowledge-base-extractor)** (`$0.01` per extracted page · `256 MB` default RAM): Crawls any website, single page, or XML sitemap and converts it into clean, YAML-frontmatted, token-chunked Markdown for RAG, ChatGPT, Claude, NotebookLM, n8n, and MCP agents.
+
+## Contact & Policies
+
+- [Async Workflow Diagnostic Intake](https://tally.so/r/J1zokK)
+- [Inquiry Form](https://datalabsolutions.web.app/#contact)
+- [Privacy Policy](https://datalabsolutions.web.app/privacy)
+- [Terms & Refunds](https://datalabsolutions.web.app/terms)
+- Support Email: `federico.dumagpi.jr@gmail.com`
