@@ -1447,6 +1447,9 @@ p { margin: 0; text-wrap: pretty; }
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
   }
+  .apify-card-wide {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 1024px) {

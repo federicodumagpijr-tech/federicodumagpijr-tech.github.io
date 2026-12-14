@@ -22,12 +22,13 @@
 
 ## Live Apify MCP & Compliance APIs (`data_lab_solutions`)
 
-All 4 Actors are published on Apify Store, support REST API and Model Context Protocol (MCP) agent integrations, and run on transparent Pay-Per-Event (PPE) pricing (`$0.00005` actor start at default memory; validation/input errors are never charged):
+All 5 Actors are published on Apify Store, support REST API and Model Context Protocol (MCP) agent integrations, and run on transparent Pay-Per-Event (PPE) pricing (`$0.00005` actor start at default memory; validation/input errors are never charged):
 
 - **[UAE Gratuity & Final Settlement Calculator](https://apify.com/data_lab_solutions/uae-gratuity-calculator)** (`$0.05` per valid calculation · `128 MB` default RAM): Deterministic UAE Mainland EOSB gratuity, annual leave encashment, pro-rata salary, Article 43 notice compensation, Article 19/28 overtime & public holidays, repatriation, lawful deductions, and Article 53 14-day settlement deadline under Federal Decree-Law No. 33 of 2021.
 - **[UAE WPS SIF File Validator](https://apify.com/data_lab_solutions/uae-wps-sif-validator)** (`$0.10` per validated `.SIF` file · `128 MB` default RAM): Pre-bank validation for UAE Wages Protection System `.SIF` files against CBUAE & MoHRE rules; catches EDR, EVP, and SCR errors, 1-fils mismatches, UAE IBAN Mod-97 errors, and Excel formatting bugs.
 - **[UAE Payroll, Attendance & WPS Discrepancy Reconciler](https://apify.com/data_lab_solutions/uae-payroll-reconciler)** (`$0.20` per reconciliation audit · `128 MB` default RAM): Deterministic 3-way payroll, attendance, and UAE WPS reconciliation engine flagging phantom/terminated payouts, duplicate payroll entries, missing active employees, base/overtime variances, bank disbursement mismatches, and MoHRE/MR 340 compliance issues.
-- **[Domain to LLM Knowledge Base & Markdown Extractor](https://apify.com/data_lab_solutions/domain-to-knowledge-base-extractor)** (`$0.01` per extracted page · `256 MB` default RAM): Crawls any website, single page, or XML sitemap and converts it into clean, YAML-frontmatted, token-chunked Markdown for RAG, ChatGPT, Claude, NotebookLM, n8n, and MCP agents.
+- **[UAE E-Invoicing (PINT AE) XML & Master Data Validator](https://apify.com/data_lab_solutions/uae-pint-ae-validator)** (`$0.10` per validation · `128 MB` default RAM): Pre-flight UAE Ministry of Finance / FTA PINT AE (UBL 2.1 / Peppol) XML invoice and customer/vendor master-data validator checking 15-digit Tax Registration Numbers (TRNs), 7 official Emirate codes, Trade Licences, VAT categories, and exact Decimal tie-outs before Accredited Service Provider (ASP) submission.
+- **[Domain to LLM Knowledge Base & Markdown Extractor](https://apify.com/data_lab_solutions/domain-to-knowledge-base-extractor)** (`$0.01` per extracted page · `256 MB` default RAM): Crawls any website, single page, or XML sitemap (respects `robots.txt` by default) and converts it into clean, YAML-frontmatted, token-chunked Markdown for RAG, ChatGPT, Claude, NotebookLM, n8n, and MCP agents.
 
 ## Contact & Policies
 
