@@ -1,13 +1,44 @@
-# Data Lab Solutions
+# Data Lab Solutions and Consulting
 
-> Founded by **Federico Dumagpi** (Data Lab Solutions and Consulting). We build unlocked Excel and Power Query workflow toolkits, deterministic UAE labor & payroll compliance APIs (Apify Store / MCP), and fixed-fee B2B operational sprints for UAE, Philippine, and global SMEs — with zero recurring SaaS lock-in.
+> **Data Lab Solutions and Consulting** builds unlocked Excel and Power Query workflow toolkits, deterministic UAE labor, payroll, and e-invoicing (PINT AE) compliance APIs (Apify Store / MCP), and fixed-fee B2B operational sprints for UAE, Philippine, and global SMEs — with zero recurring SaaS lock-in.
 
-## Core Web & Storefront
+## Core Web, Storefront & Machine-Readable Feeds
 
 - [Homepage](https://datalabsolutions.web.app/): Unlocked Excel workbooks, deterministic Power Query ETL pipelines, Power BI templates, live UAE Compliance APIs, and fixed-scope B2B sprints.
-- [Digital Toolkits Store](https://datalabsolutions.web.app/store): 14 ready-to-use Excel, Power Query, offline browser calculator, and AI prompt kits ($12–$39 USD, instant checkout via Payhip).
+- [Digital Toolkits Store](https://datalabsolutions.web.app/store): 18 ready-to-use Excel, Power Query, offline browser calculator, and AI workflow kits ($12–$68 USD, primary instant checkout via Payhip and mirror store on Gumroad).
+- [Machine-Readable Catalog Feed (JSON)](https://datalabsolutions.web.app/store/catalog.json): Static JSON catalog of all 18 storefront SKUs (prices, stacks, summaries, checkout URLs) and all 5 Apify Actors (REST sync endpoints, required inputs, key outputs).
 - [Power Query Attendance Reconciliation Guide](https://datalabsolutions.web.app/attendance-reconciliation-guide): Field manual for overnight shift pairing (`21:58` to `06:04+1`), mixed regional CSV date parsing, and HRMS leave matching.
-- [Payhip Storefront](https://payhip.com/DataLabSolutions): Direct instant-download checkout in USD.
+- [Payhip Main Storefront](https://payhip.com/DataLabSolutions): Primary instant-download checkout in USD.
+- [Gumroad Mirror Storefront](https://dumagpi8.gumroad.com/): Full mirror catalog in USD.
+- [Apify Store Publisher Profile](https://apify.com/data_lab_solutions): All 5 live REST API & MCP Actors.
+
+## Digital Toolkits Catalog (18 SKUs)
+
+### Excel, Power Query & Finance
+- **XL-01** — [Automated Payroll Attendance & Discrepancy Reconciler](https://datalabsolutions.web.app/store#payroll-audit-reconciler-advisor) (`$15.00 USD`): Win/Mac Excel `.xlsx` + AI Guide. Payhip: https://payhip.com/b/iyPZ2 | Gumroad: https://dumagpi8.gumroad.com/l/cxndxu
+- **XL-02** — [Employee Compensation & Salary Banding Calculator](https://datalabsolutions.web.app/store#compensation-banding-advisor) (`$19.00 USD`): Win/Mac Excel `.xlsx` + AI Guide. Payhip: https://payhip.com/b/ogcAM | Gumroad: https://dumagpi8.gumroad.com/l/rxtyeg
+- **XL-03** — [FinStack-360 — Multi-Company Profit & Cash Flow Consolidator](https://datalabsolutions.web.app/store#finstack-360) (`$15.00 USD`): Windows Power Query `.m` + Offline HTML Simulator. Payhip: https://payhip.com/b/Px3yB | Gumroad: https://dumagpi8.gumroad.com/l/pkzpce
+- **XL-04** — [OpsPulse — Inventory & Reorder Point Forecaster](https://datalabsolutions.web.app/store#opspulse) (`$15.00 USD`): Windows Power Query `.m` + Offline HTML Simulator. Payhip: https://payhip.com/b/3jlUe | Gumroad: https://dumagpi8.gumroad.com/l/rdtpum
+- **XL-05** — [Multi-Branch Payroll Attendance Verification Template + Guided Setup](https://datalabsolutions.web.app/store#payroll-attendance-template) (`$68.00 USD`): Windows Power Query `.m` + async guided configuration. Request: https://datalabsolutions.web.app/?topic=custom-payroll&item=XL-05#contact
+- **XL-06** — [Pass the Excel Interview Test in 48 Hours — Practical Office Prep Kit](https://datalabsolutions.web.app/store#excel-interview-test-48h) (`$12.00 USD`): 10-page A4 PDF + timed `.xlsx` mock exam & answer key. Payhip: https://payhip.com/b/ZRdCW | Gumroad: https://dumagpi8.gumroad.com/l/excel-interview-48h
+- **XL-07** — [UAE E-Invoicing (PINT AE) Master-Data & TRN Readiness Auditor](https://datalabsolutions.web.app/store#uae-pint-ae-auditor) (`$39.00 USD`): 5-tab Excel `.xlsx` + Power Query `.m` TRN script + sample UBL 2.1 XMLs + 3 PDFs ahead of the March 31, 2027 UAE ASP deadline. Payhip: https://payhip.com/b/iFg91 | Gumroad: https://dumagpi8.gumroad.com/l/uae-pint-ae-auditor
+
+### HR, Ops & Consulting AI Kits
+- **BIZ-01** — [TalentPulse — 360 Employee Review & Feedback Generator](https://datalabsolutions.web.app/store#talentpulse) (`$15.00 USD`): AI Skill + Flow JSON + CSV. Payhip: https://payhip.com/b/p0gNH | Gumroad: https://dumagpi8.gumroad.com/l/annccf
+- **BIZ-02** — [ProposalCraft — Client Proposal & Contract Creator](https://datalabsolutions.web.app/store#proposalcraft) (`$15.00 USD`): AI Skill + 3 PDFs. Payhip: https://payhip.com/b/fA0px | Gumroad: https://dumagpi8.gumroad.com/l/dralyx
+- **BIZ-03** — [ClientOnboard-OS — Client Onboarding & Kickoff Kit](https://datalabsolutions.web.app/store#clientonboard-os) (`$15.00 USD`): Offline HTML Client Intake Portal + AI Skill. Payhip: https://payhip.com/b/a392q | Gumroad: https://dumagpi8.gumroad.com/l/fxkfqu
+- **BIZ-04** — [B2B Strategist — Service Offer & Launch System](https://datalabsolutions.web.app/store#b2b-strategist) (`$15.00 USD`): Offline HTML ROI Calculator + AI Skill. Payhip: https://payhip.com/b/9Psap | Gumroad: https://dumagpi8.gumroad.com/l/diqpeo
+- **BIZ-05** — [ISO 9001 Quality Audit & SOP Creator — QMS, NCR & CAPA Kit](https://datalabsolutions.web.app/store#iso-9001-audit-kit) (`$15.00 USD`): Excel QMS/CAPA Tracker + Offline HTML FMEA Studio + AI Skill + 3 PDFs. Payhip: https://payhip.com/b/U0xiF | Gumroad: https://dumagpi8.gumroad.com/l/iso-9001-audit-kit
+- **BIZ-06** — [Salary Structure & Job Grading Toolkit — Hay, Mercer & Radford C&B Kit](https://datalabsolutions.web.app/store#salary-job-grading-kit) (`$15.00 USD`): Excel Pay Band Model + Offline HTML Simulator + AI Skill + 3 PDFs. Payhip: https://payhip.com/b/Lfl0m | Gumroad: https://dumagpi8.gumroad.com/l/salary-job-grading-kit
+- **BIZ-07** — [Management Consulting & Strategy Toolkit — TAM/SAM/SOM & SWOT Kit](https://datalabsolutions.web.app/store#consulting-strategy-kit) (`$15.00 USD`): Excel TAM/SAM/SOM Workbook + Offline HTML Strategy Studio + AI Skill + 3 PDFs. Payhip: https://payhip.com/b/i9CZ3 | Gumroad: https://dumagpi8.gumroad.com/l/consulting-strategy-kit
+
+### Software & Web Utilities
+- **APP-01** — [AI Knowledge Base Extractor (Desktop Tool)](https://datalabsolutions.web.app/store#ai-knowledge-base-extractor) (`$39.00 USD`): Standalone Windows `.exe` + cross-platform Python CLI/GUI source. Payhip: https://payhip.com/b/zHoCq | Gumroad: https://dumagpi8.gumroad.com/l/lcasfw
+- **APP-02** — [Instant Website & Landing Page Creator](https://datalabsolutions.web.app/store#instant-website-landing-page-creator) (`$15.00 USD`): Offline HTML Theme Token Studio + AI Skill (12 presets). Payhip: https://payhip.com/b/A2iZC | Gumroad: https://dumagpi8.gumroad.com/l/ypmin
+
+### Education & Wellness AI Guides
+- **EDU-01** — [Instant Lesson Planner — Unit & Lesson Creator](https://datalabsolutions.web.app/store#instant-lesson-planner) (`$15.00 USD`): K-12 AI Skill + 3 PDFs. Payhip: https://payhip.com/b/bNdGD | Gumroad: https://dumagpi8.gumroad.com/l/ipbtun
+- **LIFE-01** — [Health, Clinical Nutrition & Fitness AI Coach](https://datalabsolutions.web.app/store#health-coach) (`$25.00 USD`): Offline HTML Biomarker Dashboard + AI Skill. Payhip: https://payhip.com/b/G5Lzm | Gumroad: https://dumagpi8.gumroad.com/l/xlgywk
 
 ## Fixed-Fee B2B Services
 
@@ -15,20 +46,36 @@
 - **ISO 9001:2026 Transition Gap Audit & Visio Map Pack ($1,200 USD · 5 business days):** Clause-by-clause transition gap matrix (Clauses 4–7) plus up to 4 redrawn MS Visio SOP process maps; starts with a free 3-gap Quality Manual Table of Contents markup.
 - **AI-Search Ready Google Business Profile Overhaul ($500 USD · 72-hour turnaround):** Primary/secondary categories, AI-readable service pricing, 15 seeded Q&As, and a 30-day review & post kit.
 - **Async Workflow & SaaS TCO Diagnostic ($260 USD · 3–4 business days):** 1-page 3-year TCO roadmap + video breakdown (100% credited toward Tier 1–2 packages).
-- **Toolkit "Fit-to-Your-Data" Setup ($340 USD · 3–4 business days):** Wires 1–2 real CSV exports and up to 3 organization rules into a purchased Payhip Excel kit.
+- **Toolkit "Fit-to-Your-Data" Setup ($340 USD · 3–4 business days):** Wires 1–2 real CSV exports and up to 3 organization rules into a purchased Excel toolkit.
 - **Tier 1 — Focused Workflow Package ($950–$1,500 USD):** Power Query ETL pipeline (up to 3 sources), validation checks, SOP, walkthrough video, and 14-day stabilization.
 - **Tier 2 — Department BI / Ops System ($2,050–$3,250 USD):** Star-schema Power BI model, 3–5 KPI pages, scheduled refresh setup, SOP, and 30-day stabilization.
 - **Tier 3 — Static Web + Lead-Ops Kit ($1,225–$2,300 USD):** Up to 6 responsive pages wired into automated lead-capture routing with zero plugin bloat.
 
 ## Live Apify MCP & Compliance APIs (`data_lab_solutions`)
 
-All 5 Actors are published on Apify Store, support REST API and Model Context Protocol (MCP) agent integrations, and run on transparent Pay-Per-Event (PPE) pricing (`$0.00005` actor start at default memory; validation/input errors are never charged):
+All 5 Actors are published on Apify Store, support REST API (`POST https://api.apify.com/v2/acts/data_lab_solutions~<actor>/run-sync-get-dataset-items`) and Model Context Protocol (MCP) agent integrations, and run on Pay-Per-Event (PPE) pricing (`$0.00005` actor start at default memory; invalid/malformed inputs return structured error JSON at `$0.00` event charge; optional `idempotencyKey` prevents duplicate retry billing):
 
-- **[UAE Gratuity & Final Settlement Calculator](https://apify.com/data_lab_solutions/uae-gratuity-calculator)** (`$0.05` per valid calculation · `128 MB` default RAM): Deterministic UAE Mainland EOSB gratuity, annual leave encashment, pro-rata salary, Article 43 notice compensation, Article 19/28 overtime & public holidays, repatriation, lawful deductions, and Article 53 14-day settlement deadline under Federal Decree-Law No. 33 of 2021.
-- **[UAE WPS SIF File Validator](https://apify.com/data_lab_solutions/uae-wps-sif-validator)** (`$0.10` per validated `.SIF` file · `128 MB` default RAM): Pre-bank validation for UAE Wages Protection System `.SIF` files against CBUAE & MoHRE rules; catches EDR, EVP, and SCR errors, 1-fils mismatches, UAE IBAN Mod-97 errors, and Excel formatting bugs.
-- **[UAE Payroll, Attendance & WPS Discrepancy Reconciler](https://apify.com/data_lab_solutions/uae-payroll-reconciler)** (`$0.20` per reconciliation audit · `128 MB` default RAM): Deterministic 3-way payroll, attendance, and UAE WPS reconciliation engine flagging phantom/terminated payouts, duplicate payroll entries, missing active employees, base/overtime variances, bank disbursement mismatches, and MoHRE/MR 340 compliance issues.
-- **[UAE E-Invoicing (PINT AE) XML & Master Data Validator](https://apify.com/data_lab_solutions/uae-pint-ae-validator)** (`$0.10` per validation · `128 MB` default RAM): Pre-flight UAE Ministry of Finance / FTA PINT AE (UBL 2.1 / Peppol) XML invoice and customer/vendor master-data validator checking 15-digit Tax Registration Numbers (TRNs), 7 official Emirate codes, Trade Licences, VAT categories, and exact Decimal tie-outs before Accredited Service Provider (ASP) submission.
-- **[Domain to LLM Knowledge Base & Markdown Extractor](https://apify.com/data_lab_solutions/domain-to-knowledge-base-extractor)** (`$0.01` per extracted page · `256 MB` default RAM): Crawls any website, single page, or XML sitemap (respects `robots.txt` by default) and converts it into clean, YAML-frontmatted, token-chunked Markdown for RAG, ChatGPT, Claude, NotebookLM, n8n, and MCP agents.
+- **[UAE Gratuity & Final Settlement Calculator](https://apify.com/data_lab_solutions/uae-gratuity-calculator)** (`$0.05` / `gratuity-calculation` · `128 MB` RAM)
+  - Sync REST: `POST https://api.apify.com/v2/acts/data_lab_solutions~uae-gratuity-calculator/run-sync-get-dataset-items`
+  - Required Inputs: `basicMonthlySalary`, `joiningDate` (`YYYY-MM-DD`), `lastWorkingDay` (`YYYY-MM-DD`). Optional: `totalMonthlySalary`, `unpaidLeaveDays`, `unusedAnnualLeaveDays`, `unservedNoticeDays`, `overtimeDayHours`, `overtimeNightHours`, `idempotencyKey`.
+  - Outputs: Exact Decimal EOSB gratuity (Federal Decree-Law No. 33 of 2021), leave encashment, Art. 43 notice, Art. 19/28 overtime, lawful deductions, net payout, and Art. 53 14-day settlement deadline.
+- **[UAE WPS SIF File Validator](https://apify.com/data_lab_solutions/uae-wps-sif-validator)** (`$0.10` / `sif-validation` · `128 MB` RAM)
+  - Sync REST: `POST https://api.apify.com/v2/acts/data_lab_solutions~uae-wps-sif-validator/run-sync-get-dataset-items`
+  - Required Inputs: `sifContent` (raw `.SIF` text). Optional: `fileName`, `strictTwoDecimals` (default `true`), `requireEvpForVariablePay`, `idempotencyKey`.
+  - Outputs: `isValid`, line-by-line EDR/EVP/SCR errors, 23-char UAE IBAN ISO 7064 Mod-97 checks, 1-fils SCR tie-out check, and Excel formatting error fixes.
+  - Companion Free n8n Workflow Template: `UAE WPS .SIF Pre-Check & Error Alert` (Google Drive trigger -> Apify validation -> Email & Slack line-by-line alerts; n8n Creator Portal Workflow ID `25029`).
+- **[UAE Payroll, Attendance & WPS Discrepancy Reconciler](https://apify.com/data_lab_solutions/uae-payroll-reconciler)** (`$0.20` / `reconciliation-audit` · `128 MB` RAM)
+  - Sync REST: `POST https://api.apify.com/v2/acts/data_lab_solutions~uae-payroll-reconciler/run-sync-get-dataset-items`
+  - Required Inputs: `hrisMasterCsv` (or `hrisMasterRows`) and `payrollRegisterCsv` (or `payrollRegisterRows`). Optional: `attendanceCsv`, `payFrequency`, `tolerance`, `enableUaeWpsChecks`, `idempotencyKey`.
+  - Outputs: 3-way audit dataset flagging phantom/terminated payouts, duplicates, missing active staff, overtime/bank variances, MoHRE MR 340 checks, plus `AUDIT_REPORT.txt` in Key-Value Store.
+- **[UAE E-Invoicing (PINT AE) XML & Master Data Validator](https://apify.com/data_lab_solutions/uae-pint-ae-validator)** (`$0.10` / `pint-ae-validation` · `128 MB` RAM)
+  - Sync REST: `POST https://api.apify.com/v2/acts/data_lab_solutions~uae-pint-ae-validator/run-sync-get-dataset-items`
+  - Required Inputs: `mode` (`"xml"` or `"master_data"`) plus `xmlContent` (UBL 2.1 XML) or `masterDataRecords`/`masterDataCsv`. Optional: `strictEmirateCodes`, `requireTradeLicense`, `idempotencyKey`.
+  - Outputs: `isValid`, line-by-line 15-digit TRN, 7 Emirate code (`AUH`/`DXB`/`SHJ`/`AJM`/`UAQ`/`RAK`/`FUJ`), Trade Licence, VAT category (`S`/`Z`/`E`/`AE`/`O`), and 1-fils Decimal tie-out report.
+- **[Domain to LLM Knowledge Base & Markdown Extractor](https://apify.com/data_lab_solutions/domain-to-knowledge-base-extractor)** (`$0.01` / `page-extracted` · `256 MB` RAM)
+  - Sync REST: `POST https://api.apify.com/v2/acts/data_lab_solutions~domain-to-knowledge-base-extractor/run-sync-get-dataset-items`
+  - Required Inputs: `url`. Optional: `crawlMode` (`auto`, `single`, `domain`, `sitemap`), `maxPages`, `maxDepth`, `maxChunkChars`, `respectRobotsTxt` (default `true`), `idempotencyKey`.
+  - Outputs: Per-page YAML-frontmatted Markdown, `chunks`, `estimatedTokens`, `wordCount`, plus one merged `COMBINED_KNOWLEDGE_BASE.md` in Key-Value Store.
 
 ## Contact & Policies
 

@@ -1,6 +1,6 @@
 ---
 name: add-store-product
-description: "Adds a new Payhip digital product to datalabsolutions.web.app/store, updates all 7 count and compatibility touchpoints across store.html, index.html, script.js, and sitemap.xml, deploys live to Firebase Hosting, and verifies live in the browser. Use whenever adding or updating products on the website storefront."
+description: "Adds a new Payhip/Gumroad digital product to datalabsolutions.web.app/store, updates all count, compatibility, JSON-LD, store-catalog.json, llms.txt, and sitemap.xml touchpoints, deploys live to Firebase Hosting, and verifies live in the browser. Use whenever adding or updating products on the website storefront."
 ---
 
 # Add Store Product Workflow
@@ -25,7 +25,8 @@ Never copy paid product archives (`.zip`, `.xlsx`, `.pdf`) into the public websi
    - `store.html`: Update `.category-head .badge` and section comment.
    - `store.html`: Update `Before You Buy — Compatibility` notice if applicable.
    - `store.html`: Update `og:description` and `twitter:description` counts.
-   - `index.html`: Update `#track-record` counter under Verified Digital Toolkits.
+   - `index.html`: Update hero proof, Band 3 aside, and `#track-record` counter under Verified Digital Toolkits.
+   - `store-catalog.json` & `llms.txt`: Sync new SKU, prices, and Payhip/Gumroad URLs.
    - `sitemap.xml`: Update `<lastmod>` to today's date.
 4. Deploy live:
    - `firebase deploy --only hosting`

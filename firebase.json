@@ -14,6 +14,7 @@
       "bg_images/**",
       "images/**",
       "Product descriptions/**",
+      "website copy adjustments Async/**",
       "docs/**",
       "README.md",
       "**/*.md",
@@ -22,6 +23,12 @@
       "*/**/*.txt",
       "antigravitylogo.svg",
       "firebaselogo.svg"
+    ],
+    "rewrites": [
+      {
+        "source": "/store/catalog.json",
+        "destination": "/store-catalog.json"
+      }
     ],
     "headers": [
       {
@@ -81,6 +88,40 @@
           {
             "key": "Content-Type",
             "value": "text/plain; charset=utf-8"
+          }
+        ]
+      },
+      {
+        "source": "/store/catalog.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json; charset=utf-8"
+          },
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      },
+      {
+        "source": "/store-catalog.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json; charset=utf-8"
+          },
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
           }
         ]
       },

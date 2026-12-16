@@ -1,6 +1,6 @@
 # Reusable Runbook: Adding a New Payhip Product to `datalabsolutions.web.app`
 
-Use this checklist and prompt template whenever a new digital product is published on Payhip (`FDigitalFlow`) and needs to be added to `https://datalabsolutions.web.app/store`.
+Use this checklist and prompt template whenever a new digital product is published on Payhip (`DataLabSolutions`) and mirrored on Gumroad (`dumagpi8.gumroad.com`) and needs to be added to `https://datalabsolutions.web.app/store`.
 
 ---
 
@@ -22,7 +22,7 @@ Verify the live Payhip page price and title first, update all 7 count/compatibil
 
 ## 2. Security & Hosting Boundary Rule (Critical)
 
-- **Never copy paid deliverable files (`.zip`, `.xlsx`, `.pdf`, `.exe`, `.py`, `SKILL.md`) into `c:\Users\freda\AI Projects\mywebsite_f`.**
+- **Never copy paid deliverable files (`.zip`, `.xlsx`, `.pdf`, `.exe`, `.py`, `SKILL.md`) into `C:\Users\freda\AI Projects\01-datalab-web-and-store\mywebsite_f`.**
 - Firebase Hosting deploys the root workspace publicly. Any file placed in the public web root (unless excluded in `firebase.json`) can be downloaded directly without paying.
 - Only read the local product folder to extract accurate metadata (title, subtitle, price, compatibility, and "What's Included" bullets) for the storefront card in `store.html`.
 
@@ -117,10 +117,12 @@ Whenever a product is added (or removed), update all 7 places below so static HT
 5. **`store.html` — Category Group Section Comment & Header Badge (`.category-head .badge`):**
    - Increment `<!-- Group X: ... ([CAT_COUNT] SKUs) -->` and `<span class="badge badge-slate">[CAT_COUNT] Toolkits</span>`
    - *(Note: `script.js` also auto-syncs `.filter-count`, `#store-total-count`, and `.category-head .badge` at runtime from the `[data-sku-card]` DOM count.)*
-6. **`index.html` — Homepage Track Record Counter (`#track-record`, Line ~586):**
-   - Update `<strong class="track-val">[TOTAL] Kits</strong>` under `Verified Digital Toolkits`.
-7. **`sitemap.xml` — `<lastmod>` Dates:**
-   - Update `<lastmod>YYYY-MM-DD</lastmod>` for both `https://datalabsolutions.web.app/` and `https://datalabsolutions.web.app/store` to the current deployment date.
+6. **`index.html` — Homepage Storefront Counters (`hero-proof`, Band 3 aside & `#track-record`):**
+   - Update all toolkit counts (e.g. `18 Unlocked Toolkits`, `See All 18 Toolkits`, `<strong class="metric-val">18</strong>`).
+7. **`sitemap.xml`, `store-catalog.json` & `llms.txt`:**
+   - Update `<lastmod>YYYY-MM-DD</lastmod>` in `sitemap.xml` for `/` and `/store`.
+   - Add the new product entry (with both `payhip_url` and `gumroad_url`) to `store-catalog.json` (served at `/store/catalog.json`) and increment `total_products`.
+   - Add the new SKU line to `llms.txt` and update the `store.html` JSON-LD `ItemList` (`numberOfItems` + `Product` item).
 
 ---
 
