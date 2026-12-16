@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="domainkb-title domainkb-desc">
+  <title id="domainkb-title">Domain to LLM Knowledge Base &amp; Markdown Extractor Workflow</title>
+  <desc id="domainkb-desc">Domain or XML sitemap URL through Apify Markdown Extractor checking robots.txt, cleaning HTML, SHA-256 deduplicating, and creating 4k YAML Markdown chunks, routed via n8n to Combined KB .md, Gemini, and Claude.</desc>
+  <defs>
+    <pattern id="bg-bp-domainkb" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2E373C" stroke-width="1"/>
+    </pattern>
+    <style>
+      .wf-main { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 18px; font-weight: 700; fill: #E6DFCC; }
+      .wf-sub { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; font-weight: 500; fill: #9DA9A0; }
+      .wf-port { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 500; fill: #9DA9A0; paint-order: stroke; stroke: #232A2E; stroke-width: 6px; stroke-linejoin: round; }
+      .wf-plus { font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 600; fill: #E6DFCC; }
+    </style>
+  </defs>
+  <rect width="960" height="480" fill="#232A2E"/>
+  <rect width="960" height="480" fill="url(#bg-bp-domainkb)"/>
+  <g fill="none" stroke="#859289" stroke-width="2" stroke-linecap="round">
+    <path d="M 126 202 C 154 202, 168 202, 196 202"/>
+    <path d="M 496 202 C 524 202, 538 202, 566 202"/>
+    <path d="M 666 176 C 722 176, 722 72, 778 72"/>
+    <path d="M 666 202 C 712 202, 732 226, 778 226"/>
+    <path d="M 666 228 C 722 228, 722 380, 778 380"/>
+    <line x1="878" y1="72" x2="908" y2="72"/>
+    <line x1="878" y1="226" x2="908" y2="226"/>
+    <line x1="878" y1="380" x2="908" y2="380"/>
+  </g>
+  <g fill="none" stroke="#7A8478" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round">
+    <path d="M 236 252 C 236 302, 142 290, 142 338"/>
+    <path d="M 309 252 C 309 302, 282 290, 282 338"/>
+    <path d="M 383 252 C 383 302, 422 290, 422 338"/>
+    <path d="M 456 252 C 456 302, 562 290, 562 338"/>
+  </g>
+  <path d="M76,152 H112 A14,14 0 0 1 126,166 V238 A14,14 0 0 1 112,252 H76 A50,50 0 0 1 26,202 A50,50 0 0 1 76,152 Z" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(58,184) scale(1.5)"><g fill="none" stroke="#7FBBB3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5a14 14 0 0 0 0 19 14 14 0 0 0 0-19"/><path d="M2.5 12h19"/></g></g>
+  <circle cx="126" cy="202" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="76" y="280" text-anchor="middle" class="wf-main">Domain / XML</text>
+  <text x="76" y="299" text-anchor="middle" class="wf-sub">input: HTTPS URL</text>
+  <rect x="196" y="152" width="300" height="100" rx="14" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(216,184) scale(1.5)"><polygon points="12,2.5 21.5,19.5 16.5,19.5 12,11.2" fill="#7FBBB3"/><polygon points="12,2.5 12,11.2 7.5,19.5 2.5,19.5" fill="#A7C080"/><polygon points="7.5,19.5 16.5,19.5 14.5,15.6 9.5,15.6" fill="#DBBC7F"/></g>
+  <text x="264" y="208" text-anchor="start" class="wf-main">Markdown Extractor</text>
+  <circle cx="196" cy="202" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="496" cy="202" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="236" cy="252" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="236" y="273" text-anchor="middle" class="wf-port">Policy</text>
+  <circle cx="309" cy="252" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="309" y="273" text-anchor="middle" class="wf-port">Clean</text>
+  <circle cx="383" cy="252" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="383" y="273" text-anchor="middle" class="wf-port">Dedupe</text>
+  <circle cx="456" cy="252" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="456" y="273" text-anchor="middle" class="wf-port">Chunk</text>
+  <circle cx="142" cy="378" r="40" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(124,360) scale(1.5)"><g fill="none" stroke="#A7C080" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g></g>
+  <circle cx="142" cy="338" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="142" y="444" text-anchor="middle" class="wf-main">robots.txt</text>
+  <text x="142" y="463" text-anchor="middle" class="wf-sub">allow check</text>
+  <circle cx="282" cy="378" r="40" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(264,360) scale(1.5)"><g fill="none" stroke="#7FBBB3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="21 3 3 3 10 12.46 10 19 14 21 14 12.46 21 3"/></g></g>
+  <circle cx="282" cy="338" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="282" y="444" text-anchor="middle" class="wf-main">Clean HTML</text>
+  <text x="282" y="463" text-anchor="middle" class="wf-sub">main &amp; tables</text>
+  <circle cx="422" cy="378" r="40" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(404,360) scale(1.5)"><g fill="none" stroke="#DBBC7F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="9" y2="9"/><line x1="4" x2="20" y1="15" y2="15"/><line x1="10" x2="8" y1="3" y2="21"/><line x1="16" x2="14" y1="3" y2="21"/></g></g>
+  <circle cx="422" cy="338" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="422" y="444" text-anchor="middle" class="wf-main">SHA-256</text>
+  <text x="422" y="463" text-anchor="middle" class="wf-sub">skip repeats</text>
+  <circle cx="562" cy="378" r="40" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(544,360) scale(1.5)"><rect x="2" y="5" width="20" height="14" rx="2.4" fill="#2D353B" stroke="#A7C080" stroke-width="1.7"/><path d="M5.5 15V9l2.7 3.2L10.9 9v6" fill="none" stroke="#E6DFCC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.2 9v6m0 0-2.1-2.2m2.1 2.2 2.1-2.2" fill="none" stroke="#A7C080" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="562" cy="338" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="562" y="444" text-anchor="middle" class="wf-main">4K Chunks</text>
+  <text x="562" y="463" text-anchor="middle" class="wf-sub">YAML .md</text>
+  <rect x="566" y="152" width="100" height="100" rx="14" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(598,184) scale(1.5)"><g fill="none" stroke="#EA4B71" stroke-width="2" stroke-linecap="round"><path d="M5.5 12h4.2"/><path d="M12.5 12c2.2 0 2.3-5.2 5-5.2"/><path d="M12.5 12c2.2 0 2.3 5.2 5 5.2"/></g><circle cx="4.5" cy="12" r="2.3" fill="#343F44" stroke="#EA4B71" stroke-width="1.8"/><circle cx="11.2" cy="12" r="2.3" fill="#343F44" stroke="#EA4B71" stroke-width="1.8"/><circle cx="19" cy="6.8" r="2.3" fill="#343F44" stroke="#EA4B71" stroke-width="1.8"/><circle cx="19" cy="17.2" r="2.3" fill="#343F44" stroke="#EA4B71" stroke-width="1.8"/></g>
+  <circle cx="566" cy="202" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="666" cy="176" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="666" cy="202" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="666" cy="228" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <text x="616" y="280" text-anchor="middle" class="wf-main">Route Target</text>
+  <text x="616" y="299" text-anchor="middle" class="wf-sub">n8n / MCP</text>
+  <rect x="778" y="22" width="100" height="100" rx="14" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(810,54) scale(1.5)"><rect x="2" y="5" width="20" height="14" rx="2.4" fill="#2D353B" stroke="#A7C080" stroke-width="1.7"/><path d="M5.5 15V9l2.7 3.2L10.9 9v6" fill="none" stroke="#E6DFCC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.2 9v6m0 0-2.1-2.2m2.1 2.2 2.1-2.2" fill="none" stroke="#A7C080" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="778" cy="72" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="878" cy="72" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <rect x="908" y="60" width="24" height="24" rx="5" fill="#343F44" stroke="#56635F" stroke-width="1.5"/>
+  <text x="920" y="77" text-anchor="middle" class="wf-plus">+</text>
+  <text x="828" y="146" text-anchor="middle" class="wf-main">Combined KB</text>
+  <text x="828" y="165" text-anchor="middle" class="wf-sub">export: .md</text>
+  <rect x="778" y="176" width="100" height="100" rx="14" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(810,208) scale(1.5)"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10Z" fill="#7FBBB3" stroke="#4285F4" stroke-width="0.8"/></g>
+  <circle cx="778" cy="226" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="878" cy="226" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <rect x="908" y="214" width="24" height="24" rx="5" fill="#343F44" stroke="#56635F" stroke-width="1.5"/>
+  <text x="920" y="231" text-anchor="middle" class="wf-plus">+</text>
+  <text x="828" y="300" text-anchor="middle" class="wf-main">Gemini / RAG</text>
+  <text x="828" y="319" text-anchor="middle" class="wf-sub">push: chunks</text>
+  <rect x="778" y="330" width="100" height="100" rx="14" fill="#343F44" stroke="#475258" stroke-width="1.5"/>
+  <g transform="translate(810,362) scale(1.5)"><g stroke="#D97757" stroke-width="2.1" stroke-linecap="round"><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/><line x1="18.4" y1="5.6" x2="5.6" y2="18.4"/></g><circle cx="12" cy="12" r="2.4" fill="#D97757"/></g>
+  <circle cx="778" cy="380" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <circle cx="878" cy="380" r="4.5" fill="#9DA9A0" stroke="#232A2E" stroke-width="1.5"/>
+  <rect x="908" y="368" width="24" height="24" rx="5" fill="#343F44" stroke="#56635F" stroke-width="1.5"/>
+  <text x="920" y="385" text-anchor="middle" class="wf-plus">+</text>
+  <text x="828" y="454" text-anchor="middle" class="wf-main">Claude / MCP</text>
+  <text x="828" y="473" text-anchor="middle" class="wf-sub">load: context</text>
+</svg>

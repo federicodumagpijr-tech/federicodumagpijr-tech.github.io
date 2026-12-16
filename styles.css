@@ -1388,6 +1388,21 @@ p { margin: 0; text-wrap: pretty; }
   line-height: 1.6;
 }
 
+.apify-workflow-media {
+  margin: 0.25rem 0 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-deep);
+  overflow: hidden;
+}
+
+.apify-workflow-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
 .apify-tags {
   display: flex;
   flex-wrap: wrap;
