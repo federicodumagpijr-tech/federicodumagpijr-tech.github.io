@@ -30,15 +30,14 @@
   <meta name="twitter:description" content="Digital product licensing terms, refund rules, operational disclaimer, and WCAG 2.1 AA accessibility commitment.">
   <meta name="twitter:image" content="https://datalabsolutions.web.app/assets/og-card.png?v=20261205c">
 
-  <!-- Fonts (Non-Blocking) -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="google-fonts-css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Styles & Deferred Script -->
-  <link rel="stylesheet" href="/styles.css?v=20261213a">
-  <script src="/script.js?v=20261213a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261217b">
+  <script src="/script.js?v=20261217b" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -132,8 +131,7 @@
   </header>
 
   <!-- Shared Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <dialog id="mobile-menu" class="mobile-drawer" aria-label="Site navigation" closedby="any">
     <div class="drawer-panel">
       <div class="drawer-head">
         <a href="/" class="brand" aria-label="DataLab Solutions — Home">
@@ -162,7 +160,7 @@
         </span>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <main id="main">
     <section class="page-hero has-media">
@@ -187,7 +185,7 @@
         </div>
 
         <div class="page-hero-below">
-          <nav class="guide-toc" aria-label="Terms contents" style="margin-top: 0;">
+          <nav class="guide-toc is-flush" aria-label="Terms contents">
             <h2>Contents</h2>
             <ol>
               <li><a href="#scope">Scope, Operating Model &amp; Digital Storefront</a></li>

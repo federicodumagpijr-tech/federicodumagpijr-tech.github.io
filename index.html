@@ -30,16 +30,15 @@
   <meta name="twitter:description" content="Unlocked Excel workbooks, Power Query ETL pipelines, Power BI templates, and UAE compliance APIs by Data Lab Solutions and Consulting. Team-owned digital resources with zero SaaS lock-in.">
   <meta name="twitter:image" content="https://datalabsolutions.web.app/assets/og-card.png?v=20261205c">
 
-  <!-- Google Fonts (Non-Blocking) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="google-fonts-css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Hero Preload, Styles & Deferred Script -->
   <link rel="preload" as="image" href="/assets/hero-banner-1280.webp?v=20261212a" imagesrcset="/assets/hero-banner-800.webp?v=20261212a 800w, /assets/hero-banner-1280.webp?v=20261212a 1280w" imagesizes="(max-width: 767px) 100vw, 66vw" fetchpriority="high">
-  <link rel="stylesheet" href="/styles.css?v=20261217a">
-  <script src="/script.js?v=20261213a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261217b">
+  <script src="/script.js?v=20261217b" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -366,8 +365,7 @@
   </header>
 
   <!-- Shared Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <dialog id="mobile-menu" class="mobile-drawer" aria-label="Site navigation" closedby="any">
     <div class="drawer-panel">
       <div class="drawer-head">
         <a href="/" class="brand" aria-label="DataLab Solutions — Home">
@@ -398,7 +396,7 @@
         </span>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <main id="main">
     <!-- Band 2: Blended Corporate Collaboration Hero Inside Grid Margin -->
@@ -431,7 +429,7 @@
     </section>
 
     <!-- Band 3: Asymmetric Editorial Bento Workflow Solutions -->
-    <section class="section" data-reveal>
+    <section class="section">
       <div class="frame">
         <div class="section-head is-split">
           <div class="section-head-main">
@@ -507,7 +505,7 @@
     </section>
 
     <!-- Band 4: Why Choose Data Lab Solutions -->
-    <section class="section section-alt" id="guarantee" data-reveal>
+    <section class="section section-alt" id="guarantee">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">Some Reasons</span>
@@ -594,7 +592,7 @@
     </section>
 
     <!-- Band 5: Editorial Metrics Bar & Split Architecture Visual -->
-    <section class="section" id="track-record" data-reveal>
+    <section class="section" id="track-record">
       <div class="frame">
         <div class="section-head is-split">
           <div class="section-head-main">
@@ -665,11 +663,11 @@
     </section>
 
     <!-- Band 6: Interactive Estimator (#workflow) & Deliverable Showcase (#solutions) -->
-    <section class="section section-alt" id="solutions" data-reveal>
+    <section class="section section-alt" id="solutions">
       <div class="frame">
-        <div class="split-grid" style="margin-bottom: 3rem;">
+        <div class="split-grid mb-12">
           <div>
-            <div class="section-head" style="margin-bottom: 1.5rem;">
+            <div class="section-head is-compact">
               <span class="section-eyebrow">Capabilities &amp; Estimator</span>
               <h2>Interactive Workflow Estimator &amp; Deliverable Previews</h2>
               <p class="lead">
@@ -677,7 +675,7 @@
               </p>
             </div>
 
-            <ul class="trust-strip" aria-label="Digital product guarantees" style="margin-top: 1.5rem;">
+            <ul class="trust-strip is-compact" aria-label="Digital product guarantees">
               <li>
                 <strong>Zero Subscriptions</strong>
                 <span>One-time pricing with zero per-seat SaaS lock-in.</span>
@@ -708,7 +706,7 @@
                 <label for="sim-rows">Staff / Monthly Records</label>
                 <output id="sim-rows-val" for="sim-rows">250 records</output>
               </div>
-              <input type="range" class="sim-slider" id="sim-rows" min="10" max="5000" step="10" value="250" style="--fill: 4.81%;">
+              <input type="range" class="sim-slider" id="sim-rows" min="10" max="5000" step="10" value="250">
               <div class="sim-presets" role="group" aria-label="Record volume presets">
                 <button type="button" class="sim-preset-btn" data-sim-preset="25" aria-pressed="false">25 Small Team</button>
                 <button type="button" class="sim-preset-btn" data-sim-preset="250" aria-pressed="true">250 Growing Org</button>
@@ -1014,7 +1012,7 @@
 
         <!-- Hard-to-Replicate Operational Edge Cases & Workflow Trade-Offs -->
         <div class="edge-cases-section" id="edge-cases">
-          <div class="section-head" style="margin-bottom: 0;">
+          <div class="section-head is-flush">
             <span class="section-eyebrow">Field Notes &amp; Trade-Offs</span>
             <h3>Real-World Edge Cases Built Into Every System</h3>
             <p class="lead">
@@ -1099,7 +1097,7 @@
     </section>
 
     <!-- Band 6B: Live UAE Compliance APIs & AI Agent Tools (#apify-tools) -->
-    <section class="section section-apify" id="apify-tools" data-reveal>
+    <section class="section section-apify" id="apify-tools">
       <div class="frame">
         <div class="section-head is-split">
           <div class="section-head-main">
@@ -1375,7 +1373,7 @@
     </section>
 
     <!-- Band 7: Digital Resource Tiers, Template Setups & Workflow Add-Ons -->
-    <section class="section" id="services" data-reveal>
+    <section class="section" id="services">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">Transparent Resource Pricing</span>
@@ -1596,7 +1594,7 @@
     </section>
 
     <!-- Band 8: 3-Year TCO Defense & Architecture Decision Rule -->
-    <section class="section section-alt" id="tco" data-reveal>
+    <section class="section section-alt" id="tco">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">Financial Clarity</span>
@@ -1632,7 +1630,7 @@
           </table>
         </div>
 
-        <div class="tradeoff-block" style="margin-top: 2.5rem;">
+        <div class="tradeoff-block mt-10">
           <h3>Architecture Decision Rule: How Data Lab Solutions Protects Your Budget</h3>
           <div class="process-grid is-four">
             <article class="card process-step">
@@ -1661,7 +1659,7 @@
     </section>
 
     <!-- Band 9: Async-First Operating Model (#process) -->
-    <section class="section" id="process" data-reveal>
+    <section class="section" id="process">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">Async Delivery Model</span>
@@ -1711,7 +1709,7 @@
     </section>
 
     <!-- Band 10: FAQ -->
-    <section class="section section-alt" id="faq" data-reveal>
+    <section class="section section-alt" id="faq">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">FAQ</span>
@@ -1821,7 +1819,7 @@
     </section>
 
     <!-- Final Call-to-Action -->
-    <section class="section" id="get-started" data-reveal>
+    <section class="section" id="get-started">
       <div class="frame">
         <div class="cta-banner">
           <div>
@@ -1830,7 +1828,7 @@
             <p class="lead">
               Skip the sales calls. Start with an asynchronous diagnostic or explore our unlocked digital templates.
             </p>
-            <p style="margin-top: 0.75rem; font-size: 0.9375rem; color: var(--fg-muted);">
+            <p class="cta-note">
               Diagnostic fee is 100% credited toward Tier 1&ndash;2 builds &middot; Kits are instant downloads on Payhip.
             </p>
           </div>
@@ -1848,7 +1846,7 @@
     </section>
 
     <!-- Contact Inquiry & Async Delivery -->
-    <section class="section section-alt" id="contact" data-reveal>
+    <section class="section section-alt" id="contact">
       <div class="frame">
         <div class="section-head">
           <span class="section-eyebrow">Start Async Intake</span>
@@ -1859,7 +1857,7 @@
         </div>
 
         <div class="contact-grid">
-          <form id="contact-form" class="contact-form" novalidate action="https://api.web3forms.com/submit" method="POST">
+          <form id="contact-form" class="contact-form" novalidate action="https://api.web3forms.com/submit" method="POST" aria-describedby="form-status">
             <input type="hidden" name="access_key" value="07f11a8f-8644-425c-b5e7-c9ce2e19c98e">
             <input type="hidden" name="subject" value="Resource Inquiry — Data Lab Solutions">
             <input type="hidden" name="from_name" value="Data Lab Solutions">
@@ -1873,7 +1871,7 @@
 
             <div class="field">
               <label for="contact-email">Email Address *</label>
-              <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@company.com">
+              <input type="email" id="contact-email" name="email" required autocomplete="email" inputmode="email" placeholder="you@company.com">
             </div>
 
             <div class="field">
@@ -1927,7 +1925,7 @@
 
             <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
 
-            <p style="font-size: 0.875rem; color: var(--fg-muted);">
+            <p class="form-footnote">
               Messages go straight to <a href="mailto:federico.dumagpi.jr@gmail.com" class="inline-link">Contact Support via Email</a>. No mailing lists or automated spam.
             </p>
           </form>
@@ -1943,7 +1941,7 @@
               </span>
 
               <h3>Async Toolkit Support &amp; Global Delivery</h3>
-              <p style="font-size: 0.9375rem; color: var(--fg-muted);">
+              <p class="info-card-copy">
                 Digital toolkits ship via instant download on Payhip (DataLab Solutions). Guided template setups, schema adaptations, and workflow diagnostics are executed asynchronously with written updates and screen-recorded walkthroughs.
               </p>
 

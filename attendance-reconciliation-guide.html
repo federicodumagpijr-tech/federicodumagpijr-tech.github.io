@@ -30,15 +30,14 @@
   <meta name="twitter:description" content="4-stage Power Query pipeline and pre-payroll audit checklist backed by 18+ years of HRIS operations experience.">
   <meta name="twitter:image" content="https://datalabsolutions.web.app/assets/og-card.png?v=20261205c">
 
-  <!-- Fonts (Non-Blocking) -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="google-fonts-css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Styles & Deferred Script -->
-  <link rel="stylesheet" href="/styles.css?v=20261213a">
-  <script src="/script.js?v=20261213a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261217b">
+  <script src="/script.js?v=20261217b" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -174,8 +173,7 @@
   </header>
 
   <!-- Shared Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <dialog id="mobile-menu" class="mobile-drawer" aria-label="Site navigation" closedby="any">
     <div class="drawer-panel">
       <div class="drawer-head">
         <a href="/" class="brand" aria-label="DataLab Solutions — Home">
@@ -204,7 +202,7 @@
         </span>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <main id="main">
     <!-- Guide Header & TL;DR -->
@@ -230,7 +228,7 @@
         </div>
 
         <div class="page-hero-below">
-          <div class="guide-callout" role="note" aria-label="Direct answer summary" style="margin-top: 0; max-width: 52rem;">
+          <div class="guide-callout is-flush is-narrow" role="note" aria-label="Direct answer summary">
             <p>
               <strong>Direct Answer (4-Stage Pipeline):</strong> Reliable multi-branch attendance reconciliation replaces per-date <code>MIN</code>/<code>MAX</code> formulas with four deterministic Power Query steps: (1) culture-explicit folder ingestion and Staff ID normalization, (2) bounce-punch de-duplication within a 3&ndash;5 minute window, (3) shift-window pairing that anchors overnight clock-outs (<code>06:04+1</code>) back to the shift start date, and (4) a left-outer join against approved HRMS leave with a mandatory row-count tie-out check.
             </p>
@@ -424,7 +422,7 @@ in
         </article>
 
         <!-- Next Steps CTA Banner -->
-        <div class="cta-banner" style="margin-top: 3rem;">
+        <div class="cta-banner mt-12">
           <div>
             <span class="section-eyebrow">Global Digital Toolkits &amp; Template Resources</span>
             <h2>Automate Your Attendance Cut-Off Without Starting From Scratch</h2>

@@ -30,15 +30,14 @@
   <meta name="twitter:description" content="Zero tracking cookies, explicit inquiry consent, and data subject rights under UAE PDPL and Philippines DPA.">
   <meta name="twitter:image" content="https://datalabsolutions.web.app/assets/og-card.png?v=20261205c">
 
-  <!-- Fonts (Non-Blocking) -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="google-fonts-css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Styles & Deferred Script -->
-  <link rel="stylesheet" href="/styles.css?v=20261213a">
-  <script src="/script.js?v=20261213a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261217b">
+  <script src="/script.js?v=20261217b" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -132,8 +131,7 @@
   </header>
 
   <!-- Shared Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <dialog id="mobile-menu" class="mobile-drawer" aria-label="Site navigation" closedby="any">
     <div class="drawer-panel">
       <div class="drawer-head">
         <a href="/" class="brand" aria-label="DataLab Solutions — Home">
@@ -162,7 +160,7 @@
         </span>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <main id="main">
     <section class="page-hero has-media">
@@ -187,7 +185,7 @@
         </div>
 
         <div class="page-hero-below">
-          <div class="guide-callout" role="note" aria-label="Plain-English privacy summary" style="margin-top: 0; max-width: 52rem;">
+          <div class="guide-callout is-flush is-narrow" role="note" aria-label="Plain-English privacy summary">
             <p>
               <strong>Plain-English Summary:</strong> This website runs with <strong>zero tracking cookies, zero analytics scripts, and zero ad pixels</strong>. We only collect information you voluntarily send through our inquiry form, our Tally TCO Audit intake form, or direct email, and we never sell or rent your data.
             </p>

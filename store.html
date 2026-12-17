@@ -30,15 +30,14 @@
   <meta name="twitter:description" content="18 verified Excel workbooks, Power Query pipelines, offline browser calculators, and AI workflow kits via Payhip and Gumroad.">
   <meta name="twitter:image" content="https://datalabsolutions.web.app/assets/og-card.png?v=20261205c">
 
-  <!-- Fonts (Non-Blocking) -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="google-fonts-css" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Styles & Script -->
-  <link rel="stylesheet" href="/styles.css?v=20261213a">
-  <script src="/script.js?v=20261213a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261217b">
+  <script src="/script.js?v=20261217b" defer></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -1049,8 +1048,7 @@
   </header>
 
   <!-- Mobile Navigation Drawer -->
-  <div id="mobile-menu" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <dialog id="mobile-menu" class="mobile-drawer" aria-label="Site navigation" closedby="any">
     <div class="drawer-panel">
       <div class="drawer-head">
         <a href="/" class="brand" aria-label="DataLab Solutions — Home">
@@ -1079,7 +1077,7 @@
         </span>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <main id="main">
     <!-- Store Hero & Runtime Disclosure -->
@@ -1096,7 +1094,7 @@
               Practical spreadsheets, Windows Power Query pipelines, offline browser calculators, and cross-platform AI workflows designed for immediate setup with zero ongoing software subscriptions.
             </p>
 
-            <div class="cta-row" style="margin-top: 0.75rem;">
+            <div class="cta-row mt-3">
               <a href="https://payhip.com/DataLabSolutions?utm_source=datalabsolutions&amp;utm_medium=store&amp;utm_campaign=store-hero" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                 Visit Official Payhip Store (DataLab Solutions)
                 <svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -1113,11 +1111,11 @@
         </div>
 
         <div class="page-hero-below">
-          <div class="disclosure-box" role="note" aria-label="Before you buy: compatibility, checkout, and support" style="margin-top: 0;">
+          <div class="disclosure-box is-flush" role="note" aria-label="Before you buy: compatibility, checkout, and support">
             <p>
               <strong>Before You Buy — Compatibility:</strong> Standard Excel workbooks (<strong>XL-01, XL-02 &amp; XL-06</strong>) work on both Windows and Mac Excel. Multi-file Power Query automation tools (<strong>XL-03, XL-04, XL-05, XL-07</strong>) and the desktop web extractor (<strong>APP-01</strong>) require a <strong>Windows PC</strong> (APP-01 also includes cross-platform Python source; XL-07 standard audit formulas also run on Mac). All bundled offline browser tools and AI prompt guides work privately on Windows, Mac, and mobile with no cloud uploads.
             </p>
-            <p style="margin-top: 0.5rem;">
+            <p class="mt-2">
               <strong>Checkout &amp; Async Support:</strong> Instant-download toolkits are priced in <strong>USD</strong> and delivered securely via <strong>Payhip (main storefront)</strong> and <strong>Gumroad (mirror storefront)</strong>, both handling currency conversion and local tax automatically. Need a <strong>Google Sheets or Mac adaptation</strong>, or the guided payroll setup (<strong>XL-05</strong>)? Use the contact form to confirm scope asynchronously first—all requests receive a written email response within one business day.
             </p>
           </div>
@@ -1126,7 +1124,7 @@
     </section>
 
     <!-- Categorized Store Catalog -->
-    <section class="section" data-reveal>
+    <section class="section">
       <div class="frame">
         <!-- Filter Toolbar -->
         <div class="store-toolbar">
@@ -2115,7 +2113,7 @@
         </section>
 
         <!-- Bottom Custom Template Adaptation Banner -->
-        <div class="cta-banner" data-reveal>
+        <div class="cta-banner">
           <div>
             <span class="section-eyebrow">Template Adaptation &amp; Guided Setup</span>
             <h2>Need a Custom Attendance Pipeline, Power BI Model, or Google Sheets Adaptation?</h2>
